@@ -1,8 +1,8 @@
-Continuos Integration triggers automatic build process for each commit on the main branch.
-
-You will be able to download builds for Windows, Linux, OSX and HTML5.
+Godot Game Template triggers automatic build process for each new commit made on the main branch.
 
 It will be enabled by default if you created a project following [the instructions in the readme](https://github.com/crystal-bit/godot-game-template#start-a-project-with-godot-game-template).
+
+Continuous Integration is achieved thanks to https://github.com/aBARICHELLO/godot-ci 
 
 ## Where to find the builds
 
