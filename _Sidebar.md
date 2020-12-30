@@ -1,8 +1,8 @@
 # Home
 
 * [[Home]]
+* [[Getting started]]
 * [[Project conventions]]
-* [[Getting started [TODO] ]]
 
 ## How to
 
