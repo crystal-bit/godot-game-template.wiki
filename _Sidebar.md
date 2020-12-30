@@ -10,7 +10,10 @@
 
 ## API Docstrings
 
-* [autoload/game.gd](./scripts/Game.md)
-* [scenes/main/main.gd](./scripts/Main.md)
-* [scenes/transitions/transition.gd](scripts/Transition.md)
-* [scenes/main/scenes.gd](scripts/Scenes.md)
+* `autoload/`
+  * [[Game.md]]
+* `scenes/main/`
+  * [[Main]]
+  * [[Scenes]]
+* `scenes/transition`
+  * [[Transition]]
