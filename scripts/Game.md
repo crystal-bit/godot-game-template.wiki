@@ -1,6 +1,6 @@
 # Game
 
-**Extends:** [Node](../Node)
+**Extends:** Node
 
 ## Description
 

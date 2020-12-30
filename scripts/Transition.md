@@ -2,7 +2,7 @@
 
 # Transition
 
-**Extends:** [CanvasLayer](../CanvasLayer)
+**Extends:** CanvasLayer
 
 ## Description
 

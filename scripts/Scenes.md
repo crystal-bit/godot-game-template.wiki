@@ -2,7 +2,7 @@
 
 # Scenes
 
-**Extends:** [Node](../Node)
+**Extends:** Node
 
 ## Description
 
