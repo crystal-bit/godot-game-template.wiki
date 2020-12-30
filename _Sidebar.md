@@ -1,4 +1,4 @@
-# Home
+# Table of contents
 
 * [[Home]]
 * [[Getting started]]
