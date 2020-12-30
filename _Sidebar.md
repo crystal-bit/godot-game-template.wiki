@@ -11,7 +11,7 @@
 ## API Docstrings
 
 * `autoload/`
-  * [[Game.md]]
+  * [[Game]]
 * `scenes/main/`
   * [[Main]]
   * [[Scenes]]
