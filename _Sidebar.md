@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Project conventions]]
+* [[Getting started [TODO] ]]
 
 ## How to
 
