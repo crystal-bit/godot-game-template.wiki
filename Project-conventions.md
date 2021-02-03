@@ -20,7 +20,7 @@ to follow official Godot guideline about grouping assets with scenes.
 
 [l2]: https://docs.godotengine.org/en/stable/classes/class_resource.html#class-resource
 
-### Lower Case files
+### Lower Case file names
 
 This is recommended by Godot Engine documentation as well. It may seem a limitation, but it may save time later on development and publishing on multiple operating systems.
 
