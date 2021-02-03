@@ -1,7 +1,9 @@
-**godot-game-template** follows mostly the official [Godot Engine guidelines](https://docs.godotengine.org/en/stable/getting_started/workflow/project_setup/project_organization.html#style-guide):
+**godot-game-template** follows mostly the official [Godot Engine guidelines][l1]:
 
 - `snake_case` lowercase names for files and folders
 - `PascalCase` for node names
+
+[l1]: https://docs.godotengine.org/en/stable/getting_started/workflow/project_setup/project_organization.html#style-guide
 
 ### Project structure
 
@@ -11,10 +13,12 @@
   - Contains godot scenes (both reusable scenes and "game screen" scenes)
   - Scene folders can contain `.gd` scripts or resources used by the scene
 - `resources/`
-  - Contains resources that are shared (or may be shared) by multiple scenes. Eg: font resource
+  - Contains [godot resources][l2] that are shared (or may be shared) by multiple scenes. Eg: font resource
 
 I always found this project structure work fine for my projects, but it may be updated in the future 
 to follow official Godot guideline about grouping assets with scenes.
+
+[l2]: https://docs.godotengine.org/en/stable/classes/class_resource.html#class-resource
 
 ### Lower Case files
 
