@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Getting started]]
 * [[Project conventions]]
+* [Addons & Plugins](https://github.com/crystal-bit/godot-game-template/wiki/Addons-&-Plugins)
 
 ## How to
 
