@@ -10,6 +10,8 @@ A list of addons that may be considered for inclusion.
 
 - [Monitor overlay](https://github.com/HungryProton/monitor_overlay)
   - graphs with stats about FPS, memory usage, draw calls, node count, ...
+- [GDPerfMonitor](https://github.com/aleksandrbazhin/GdPerfMonitor)
+  - stats graphs, similar to ThreeJS stats
 - [File editor](https://github.com/fenix-hub/godot-engine.file-editor)
   - read and write CSV, JSON, TXT, and many other file types.
 - [GodotRecorder](https://github.com/henriquelalves/GodotRecorder)
