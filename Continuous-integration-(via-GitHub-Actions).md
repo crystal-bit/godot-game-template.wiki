@@ -2,7 +2,10 @@ Godot Game Template triggers automatic build process for each new commit made on
 
 It will be enabled by default if you created a project following [the instructions in the readme](https://github.com/crystal-bit/godot-game-template#start-a-project-with-godot-game-template).
 
-Continuous Integration is achieved thanks to https://github.com/aBARICHELLO/godot-ci 
+Continuous Integration is achieved thanks to:
+- https://github.com/aBARICHELLO/godot-ci  
+- https://github.com/croconut/godot-multi-builder
+- https://github.com/josephbmanley/butler-publish-itchio-action
 
 ## Where to find the builds
 
@@ -17,3 +20,25 @@ Continuous Integration is achieved thanks to https://github.com/aBARICHELLO/godo
 :three: Download the builds.
 
 ![Screenshot from 2020-12-05 18-37-17](https://user-images.githubusercontent.com/6860637/101259385-e8453000-3728-11eb-8d88-cb9ada63272d.png)
+
+## Automatic itch.io deploy
+
+:one: Open the **Settings** tab in your repo
+![1](https://user-images.githubusercontent.com/72763162/113701633-ad540880-96d8-11eb-90d5-ca65bbc6c72f.png)
+
+:two: Open the **secrets** tab
+![2](https://user-images.githubusercontent.com/72763162/113701657-b513ad00-96d8-11eb-84d4-4e77f9713dbf.png)
+
+:three: Set up three secrets: `BUTLER_CREDENTIALS` (with your itch.io api key), `ITCH_GAME` (with your game name), `ITCH_USER` (with your itch.io username)
+![3](https://user-images.githubusercontent.com/72763162/113701662-b7760700-96d8-11eb-8ccd-10f5944f5e7b.png)
+
+:four: Open `godot-game-template/.github/workflows/godot-ci.yml`
+![4](https://user-images.githubusercontent.com/72763162/113701668-b9d86100-96d8-11eb-961e-647bbfcfe05e.png)
+
+:five: Comment line 91
+![5](https://user-images.githubusercontent.com/72763162/113701672-bba22480-96d8-11eb-8a2a-b25eaffeb598.png)
+
+:six: Enjoy automatic itch.io export!
+[Here](https://user-images.githubusercontent.com/72763162/113707728-99140980-96e0-11eb-8872-3e79b0886884.mp4) a video tutorial
+
+[![](https://res.cloudinary.com/marcomontalbano/image/upload/v1617735030/video_to_markdown/images/google-drive--1QW5N7uHaf9iFS1YHFh8RbK5vj8Q1Rj1r-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://user-images.githubusercontent.com/72763162/113707728-99140980-96e0-11eb-8872-3e79b0886884.mp4 "")
