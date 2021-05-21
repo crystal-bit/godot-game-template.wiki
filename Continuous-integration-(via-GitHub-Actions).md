@@ -35,10 +35,15 @@ Continuous Integration is achieved thanks to:
 :four: Open `godot-game-template/.github/workflows/godot-ci.yml`
 ![4](https://user-images.githubusercontent.com/72763162/113701668-b9d86100-96d8-11eb-961e-647bbfcfe05e.png)
 
-:five: Comment line 91
-![5](https://user-images.githubusercontent.com/72763162/113701672-bba22480-96d8-11eb-8a2a-b25eaffeb598.png)
-
+:five: Change itch.io to true in line 10
 :six: Enjoy automatic itch.io export!
 [Here](https://user-images.githubusercontent.com/72763162/113707728-99140980-96e0-11eb-8872-3e79b0886884.mp4) a video tutorial
 
 [![](https://res.cloudinary.com/marcomontalbano/image/upload/v1617735030/video_to_markdown/images/google-drive--1QW5N7uHaf9iFS1YHFh8RbK5vj8Q1Rj1r-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://user-images.githubusercontent.com/72763162/113707728-99140980-96e0-11eb-8872-3e79b0886884.mp4 "")
+## Android release export
+:one: Open the **Settings** tab in your repo
+:two: Open the **secrets** tab
+:three: Set up three secrets: `K8S_SECRET_RELEASE_KEYSTORE_BASE64` ( with the base64 version of the release key), `K8S_SECRET_RELEASE_USER` (with the user of your key) `K8S_SECRET_RELEASE_PASSWORD` (with the password of your key)
+:four: Open `godot-game-template/.github/workflows/godot-ci.yml`
+:five: Change release android to true in line 11
+:six: Enjoy automatic android release export!
