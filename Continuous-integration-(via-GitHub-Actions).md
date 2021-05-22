@@ -35,7 +35,7 @@ Continuous Integration is achieved thanks to:
 :four: Open `godot-game-template/.github/workflows/godot-ci.yml`
 ![4](https://user-images.githubusercontent.com/72763162/113701668-b9d86100-96d8-11eb-961e-647bbfcfe05e.png)
 
-:five: Change itch.io to true in line 10
+:five: Change itch.io to true in line 11
 
 :six: Enjoy automatic itch.io export!
 [Here](https://user-images.githubusercontent.com/72763162/113707728-99140980-96e0-11eb-8872-3e79b0886884.mp4) a video tutorial
@@ -50,6 +50,6 @@ Continuous Integration is achieved thanks to:
 
 :four: Open `godot-game-template/.github/workflows/godot-ci.yml`
 
-:five: Change release android to true in line 11
+:five: Change release android to true in line 12
 
 :six: Enjoy automatic android release export!
