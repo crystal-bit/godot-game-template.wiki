@@ -23,4 +23,4 @@ A list of addons that may be considered for inclusion.
 
 ### Inspiring readings
 
-- [Shovel Knight Debug Features](https://www.gamasutra.com/blogs/DavidDAngelo/20200727/367031/Shovel_Knight_Debug_Features.php)
+- [Shovel Knight Debug Features](https://www.yachtclubgames.com/blog/shovel-knight-debug-features)
