@@ -20,6 +20,7 @@ A list of addons that may be considered for inclusion.
   - In game console, customizable with new commands
 - [Godot RandUtils](https://github.com/JulienVanelian/godot-rand-utils)
   - Utility to get random values (random pick from a list, random vector, boolean, string, ...)
+- [godot-screencast-keys-node](https://github.com/dueddel/godot-screencast-keys-node)
 
 ### Inspiring readings
 
