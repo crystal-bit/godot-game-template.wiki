@@ -22,6 +22,12 @@ A list of addons that may be considered for inclusion.
 - [GodotRecorder](https://github.com/henriquelalves/GodotRecorder)
 - [godot-screencast-keys-node](https://github.com/dueddel/godot-screencast-keys-node)
 
-### Inspiring readings
+## Inspirations
+
+### Debug menu
 
 - [Shovel Knight Debug Features](https://www.yachtclubgames.com/blog/shovel-knight-debug-features)
+- Tormented Souls debug menu (https://twitter.com/manfightdragon/status/1467386618835206147)
+<a href="https://pbs.twimg.com/media/FF00WYXVEAMBJwP?format=jpg&name=large">
+  <img width=500 src="https://pbs.twimg.com/media/FF00WYXVEAMBJwP?format=jpg&name=large" />
+</a>
