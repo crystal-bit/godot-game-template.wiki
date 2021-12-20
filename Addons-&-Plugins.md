@@ -12,14 +12,14 @@ A list of addons that may be considered for inclusion.
   - graphs with stats about FPS, memory usage, draw calls, node count, ...
 - [GDPerfMonitor](https://github.com/aleksandrbazhin/GdPerfMonitor)
   - stats graphs, similar to ThreeJS stats
-- [File editor](https://github.com/fenix-hub/godot-engine.file-editor)
-  - read and write CSV, JSON, TXT, and many other file types.
-- [GodotRecorder](https://github.com/henriquelalves/GodotRecorder)
-  - Record  frames from in-game footage
 - [Godot Console](https://github.com/quentincaffeino/godot-console)
   - In game console, customizable with new commands
 - [Godot RandUtils](https://github.com/JulienVanelian/godot-rand-utils)
   - Utility to get random values (random pick from a list, random vector, boolean, string, ...)
+- [Event Bus](https://github.com/Naata/godot-event-bus)
+- [File editor](https://github.com/fenix-hub/godot-engine.file-editor)
+  - read and write CSV, JSON, TXT, and many other file types.
+- [GodotRecorder](https://github.com/henriquelalves/GodotRecorder)
 - [godot-screencast-keys-node](https://github.com/dueddel/godot-screencast-keys-node)
 
 ### Inspiring readings
