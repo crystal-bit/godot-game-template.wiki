@@ -22,7 +22,7 @@ A list of addons that may be considered for inclusion.
 - [GodotRecorder](https://github.com/henriquelalves/GodotRecorder)
 - [godot-screencast-keys-node](https://github.com/dueddel/godot-screencast-keys-node)
 
-## Inspirations
+## Future addon inspiration
 
 ### Debug menu
 
@@ -33,3 +33,9 @@ A list of addons that may be considered for inclusion.
 <a href="https://pbs.twimg.com/media/FF00WYXVEAMBJwP?format=jpg&name=large">
   <img width=500 src="https://pbs.twimg.com/media/FF00WYXVEAMBJwP?format=jpg&name=large" />
 </a>
+
+- [r3f-perf](https://github.com/utsuboco/r3f-perf)
+<img width=500 src="https://i.imgur.com/fTn12dQ.png" />
+
+
+
